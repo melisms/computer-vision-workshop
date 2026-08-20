@@ -1,2 +1,6 @@
 /.venv
 /venv
+/VisDrone2019-MOT-val
+/*.keras
+/*.mp4
+/*.pt
